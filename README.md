@@ -1,10 +1,10 @@
-# 📦 InventoryOS — Smart SaaS Inventory Management
+#  InventoryOS — Smart SaaS Inventory Management
 
 InventoryOS is a modern, event-driven, multi-tenant inventory management system designed for scale. It allows multiple brands to seamlessly manage their products, track live stock updates, and confidently handle high-concurrency purchase scenarios without race conditions.
 
 ---
 
-## 🏗️ Architecture & Core Concepts
+## Architecture & Core Concepts
 
 ### 1. Multi-Tenant Architecture
 Instead of building for a single store, the underlying database models are strictly partitioned by `brandId`. When a user registers an account, the system dynamically provisions a workspace for their brand. All incoming REST, webhook, and Socket queries interact strictly within this filtered namespace.
@@ -19,7 +19,7 @@ Actions like triggering real-time UI stock updates, sending low-stock notificati
 
 ---
 
-## 🛠️ The Tech Stack
+##  The Tech Stack
 
 ### Client Framework
 * **React 18** via Vite (Optimized HMR Build)
@@ -43,7 +43,7 @@ Actions like triggering real-time UI stock updates, sending low-stock notificati
 
 ---
 
-## 🚀 Setup & Installation
+##  Setup & Installation
 
 ### Requirements
 You will need instances of both `MongoDB` and `Redis` running on your local machine to fully utilize the system.
@@ -80,7 +80,7 @@ Visit the designated Vite endpoint locally (typically `http://localhost:5173`) t
 
 ---
 
-## 💻 Webhook Configuration (For Integrations)
+##  Webhook Configuration (For Integrations)
 Users are capable of configuring URLs to listen to real-time events. Webhook payloads are automatically signed with `X-InventoryOS-Signature` using `SHA-256`. 
 Supported Events:
 - `stock.updated`
